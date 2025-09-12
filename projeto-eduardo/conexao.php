@@ -17,7 +17,7 @@ if (!$conexao) {
 mysqli_set_charset($conexao, "utf8");
 
 
-$cloud_name = "duf7wiafn"; 
+$cloud_name = "duf7wiafn";
 $api_key    = "625244135965318";
 $api_secret = "T8dbumx32fNK-rcCX7NfgBRpx0k"
 
